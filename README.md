@@ -47,3 +47,4 @@ Reports using SQL
 - INNER JOIN
 - GROUP BY
 - Aggregate Functions
+Project completed successfully.
